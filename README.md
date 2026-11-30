@@ -18,9 +18,17 @@
 ### Project Infinity X v3.X
 | Type  | Source | Branch |
 |----|----|----|
-| Device | [mt6781-devs/android_device_xiaomi_fleur](https://github.com/mt6781-devs/android_device_xiaomi_fleur) | lineage-23.2 |
+| Device | [StasGr12/android_device_xiaomi_fleur​](https://github.com/StasGr12/android_device_xiaomi_fleur​) | Infinity-16 |
 | Vendor | [z3rh0/proprietary_vendor_xiaomi_fleur](https://github.com/z3rh0/proprietary_vendor_xiaomi_fleur) | lineage-23.2 |
 | Kernel | [StasGr12/android_kernel_xiaomi_mt6781](https://github.com/StasGr12/android_kernel_xiaomi_mt6781) | lineage-23.2-ksun-susfs |
+
+### Project Infinity X v4.X
+| Type  | Source | Branch |
+|----|----|----|
+| Device | [StasGr12/android_device_xiaomi_fleur​](https://github.com/StasGr12/android_device_xiaomi_fleur​) | Infinity-17 |
+| Vendor | [Afifmomin/vendor_xiaomi_fleur​](Afifmomin/vendor_xiaomi_fleur​) | lineage-24.0 |
+| Kernel | [Daliboss/fleux​](https://gitlab.com/Daliboss/fleux​) | lineage-24.0 |
+
 
 # Instructions:
 ## Flashing Instuctions
@@ -35,7 +43,7 @@ Before installing please remember that:
 
 ### Prequirements:
 - Unlocked Bootloader
-### Instructions:
+### MANUAL METHOD:
  1. Download and install:
    - [ADB & FASTBOOT](https://developer.android.com/tools/releases/platform-tools?hl=en)
    - [Google USB Drivers](https://developer.android.com/studio/run/win-usb?hl=en)
@@ -64,6 +72,10 @@ Before installing please remember that:
     - Make sure that you replace "ROM NAME" with the real name of ROM zip file
     - Press the reboot to system button
  6. Enjoy!
+### FLASH IN BROWSER:
+ 1. Open [My OpenFlash Fork](https://stasgr12.github.io/openflash/) (Thanks [@bobaka10](https://github.com/bobaka10/) for the orginal project) in WebUSB supported web browser (For example: Google Chrome, Microsoft Edge).
+ 2. Follow the instructions on page.
+ 3. Enjoy!
 
 ## Activating Viper4FX
  1. Open ViperFX app
