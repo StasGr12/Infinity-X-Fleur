@@ -72,7 +72,7 @@ Before installing please remember that:
     - Make sure that you replace "ROM NAME" with the real name of ROM zip file
     - Press the reboot to system button
  6. Enjoy!
-### FLASH IN BROWSER:
+### FLASH IN BROWSER METHOD:
  1. Open [My OpenFlash Fork](https://stasgr12.github.io/openflash/) (Thanks [@bobaka10](https://github.com/bobaka10/) for the orginal project) in WebUSB supported web browser (For example: Google Chrome, Microsoft Edge).
  2. Follow the instructions on page.
  3. Enjoy!
