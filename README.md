@@ -26,7 +26,7 @@
 | Type  | Source | Branch |
 |----|----|----|
 | Device | [StasGr12/android_device_xiaomi_fleur​](https://github.com/StasGr12/android_device_xiaomi_fleur​) | Infinity-17 |
-| Vendor | [Afifmomin/vendor_xiaomi_fleur​](Afifmomin/vendor_xiaomi_fleur​) | lineage-24.0 |
+| Vendor | [StasGr12/vendor_xiaomi_fleur​](StasGr12/vendor_xiaomi_fleur​) | lineage-24.0 |
 | Kernel | [Daliboss/fleux​](https://gitlab.com/Daliboss/fleux​) | lineage-24.0 |
 
 
