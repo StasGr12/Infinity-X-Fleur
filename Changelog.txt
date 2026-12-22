@@ -1,5 +1,5 @@
 • Updated Project Infinity X Source
-• Updated Fleux kernel to v16
+• Updated Fleux kernel to v15
 • Fixed Low Volume on Calls Issue
 
 Kernel Side Fixes:
