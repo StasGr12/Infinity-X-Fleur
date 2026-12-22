@@ -1,7 +1,9 @@
 • Updated Project Infinity X Source
-• Applied SEPolicy Fixes by @mars300809 at Telegram
-• Fully Fixed Vibration Issues
-• Updated Fleux kernel to v11
+• Updated Fleux kernel to v16
+• Fixed Low Volume on Calls Issue
+
+Kernel Side Fixes ( Author: daliboss @ gitlab ):
+•  Fixed Droping Calls on Idle
 
 Notes:
 • If you use Integrity Box or any other magisk module that spoofs security patch date please disable it
