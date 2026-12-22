@@ -2,8 +2,8 @@
 • Updated Fleux kernel to v16
 • Fixed Low Volume on Calls Issue
 
-Kernel Side Fixes ( Author: daliboss @ gitlab ):
-•  Fixed Droping Calls on Idle
+Kernel Side Fixes:
+•  Fixed Droping Calls on Idle ( Author: afifmomin @ github )
 
 Notes:
 • If you use Integrity Box or any other magisk module that spoofs security patch date please disable it
